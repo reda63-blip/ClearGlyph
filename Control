@@ -1,0 +1,9 @@
+Package: com.example.clearglyph
+Name: ClearGlyph
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Colored glyphs on clear glass icons
+Maintainer: Me
+Author: Me
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
