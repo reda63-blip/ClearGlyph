@@ -1,0 +1,21 @@
+Name: build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: theos/theos
+          submodules: recursive
+          path: theos
+      - run: |
+          git clone --depth 1 https://github.com/theos/sdks.git sdks
+          mv sdks/iPhoneOS16.5.sdk theos/sdks/
+          brew install make ldid xz
+      - run: THEOS="$PWD/theos" gmake package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deb
+          path: packages/*.deb
