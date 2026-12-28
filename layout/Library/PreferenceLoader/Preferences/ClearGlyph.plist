@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>entry</key><dict><key>cell</key><string>PSLinkCell</string><key>label</key><string>ClearGlyph</string></dict>
+<key>items</key><array>
+<dict><key>cell</key><string>PSSwitchCell</string><key>label</key><string>Enabled</string><key>key</key><string>enabled</string><key>default</key><true/><key>defaults</key><string>com.example.clearglyph</string></dict>
+<dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Glyph opacity</string></dict>
+<dict><key>cell</key><string>PSSliderCell</string><key>key</key><string>opacity</string><key>default</key><real>1</real><key>min</key><real>0.3</real><key>max</key><real>1</real><key>showValue</key><true/><key>defaults</key><string>com.example.clearglyph</string></dict>
+<dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Color intensity</string></dict>
+<dict><key>cell</key><string>PSSliderCell</string><key>key</key><string>intensity</string><key>default</key><real>1</real><key>min</key><real>0</real><key>max</key><real>2</real><key>showValue</key><true/><key>defaults</key><string>com.example.clearglyph</string></dict>
+<dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Glass strength</string></dict>
+<dict><key>cell</key><string>PSSliderCell</string><key>key</key><string>glass</string><key>default</key><real>0.18</real><key>min</key><real>0</real><key>max</key><real>0.6</real><key>showValue</key><true/><key>defaults</key><string>com.example.clearglyph</string></dict>
+<dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Single tint (hex, empty = original)</string><key>footerText</key><string>Respring after changing settings.</string></dict>
+<dict><key>cell</key><string>PSEditTextCell</string><key>label</key><string>Hex</string><key>key</key><string>hex</string><key>default</key><string></string><key>defaults</key><string>com.example.clearglyph</string></dict>
+</array></dict></plist>
